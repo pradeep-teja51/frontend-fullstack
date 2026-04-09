@@ -3,6 +3,8 @@ import React, { useState } from 'react'
 import { useApp } from '../context/AppContext'
 import { Shield, Home, Compass, BookOpen, ArrowRight, Globe, Star, MapPin, Check, Users, Map } from 'lucide-react'
 import { loginUser } from "../api";
+import Signup from "../Signup";
+
 const ROLES = [
   { key: 'Admin', label: 'Administrator', sub: 'Manage platform, approve guides & oversee all content', ico: <Shield size={19} />, color: '#6366F1' },
   { key: 'Host', label: 'Homestay Host', sub: 'List your property worldwide & manage bookings', ico: <Home size={19} />, color: '#EA580C' },

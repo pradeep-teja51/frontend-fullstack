@@ -7,6 +7,7 @@ import HostPages   from './pages/host/HostPages'
 import TouristPages from './pages/tourist/TouristPages'
 import GuidePages  from './pages/guide/GuidePages'
 
+
 const DEFAULT_PAGE = {
   Admin:     'dashboard',
   Host:      'dashboard',
